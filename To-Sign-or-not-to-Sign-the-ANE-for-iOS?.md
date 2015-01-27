@@ -1,4 +1,4 @@
-If you look at the example.build.config, you will see options for signing your ANE. If you don't want to go the hassle, you can modify the build.xml to not use signing.
+If you look at the example.build.config, you will see options for signing your ANE for use with iOS. If you don't want to go the hassle, you can modify the build.xml to not use signing.
 Just comment out these lines in the build.xml:
 
 	<target name="package" description="Create the extension package">
